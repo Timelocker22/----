@@ -8,7 +8,7 @@ int main(){
     int x,y;
     cin >> x >> y;
     int sum = Sum(x,y);
-    int raz = x - y;
+    int raz = x - y - y;
     cout << sum;
     cout << raz;
 }
