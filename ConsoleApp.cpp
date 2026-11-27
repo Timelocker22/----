@@ -10,5 +10,5 @@ int main(){
     int sum = Sum(x,y);
     int raz = x - y - y;
     cout << sum;
-    cout << raz;
+    cout << raz; //Вывод разности
 }
